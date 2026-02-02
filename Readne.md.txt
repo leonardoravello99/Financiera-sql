@@ -1,0 +1,27 @@
+# Financiera - SQL Server
+
+Proyecto SQL desarrollado en SQL Server para analizar aportes y retiros de usuarios.
+
+## 📋 Descripción
+Se modelan movimientos financieros de usuarios y se realizan consultas para:
+- Total de aportes y retiros en diciembre 2021
+- Cantidad y promedio de movimientos por fecha
+- Usuario con mayor monto en aportes
+- Se creo un usuario mas para distinguir la cantidad y promedio de movimientos por fecha
+
+## ⚙️ Requisitos
+- SQL Server 2016+
+- SQL Server Management Studio (SSMS)
+
+## ▶️ Cómo ejecutar
+
+1. Ejecutar `schema.sql`
+2. Ejecutar `inserts.sql`
+3. Ejecutar `queries.sql`
+
+## 🧠 Notas técnicas
+- La columna `fecha` está definida como tipo DATE
+- Se utiliza filtrado por rango de fechas para evitar errores
+
+## ✍️ Autor
+Leonardo Ravello Aguado
